@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comet Cup Soccer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0c1f13; min-height: 100%; }
+  body { display: flex; flex-direction: column; align-items: center; justify-content: center;
+         font-family: system-ui, sans-serif; color: #eaf6ec; }
+  h1 { font-size: 15px; letter-spacing: 0.14em; margin: 14px 0 8px; color: #ffd94a;
+       text-transform: uppercase; font-weight: 700; }
+  canvas { background: #12351f; border-radius: 8px; box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+           max-width: 96vw; height: auto; }
+  p { font-size: 13px; color: #b9d6c0; margin: 10px 0 16px; text-align: center; line-height: 1.5; }
+  p b { color: #eaf6ec; }
+</style>
+</head>
+<body>
+<h1>Comet Cup Soccer</h1>
+<canvas id="game" width="960" height="640"></canvas>
+<p><b>WASD / arrows</b> move &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>Space</b> pass
+&nbsp;·&nbsp; <b>Z</b> or <b>click</b> shoot &nbsp;·&nbsp; <b>R</b> restart after full time<br>
+Azure Comets (you) vs Crimson Foxes — 5-a-side, 2:00 on the clock, most goals wins.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
